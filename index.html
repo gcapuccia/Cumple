@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Feliz Cumple ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Fuente -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <!-- SweetAlert2 -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🎉 Felices 30 Amor 🎉</h1>
+
+    <p>
+      Hoy no es un cumpleaños cualquiera... 💖<br><br>
+      Preparé algo especial para vos: una <strong>búsqueda del tesoro</strong> 😏<br><br>
+      
+      Vas a ir resolviendo desafíos.<br>
+      Cada respuesta correcta te llevará al siguiente nivel...<br><br>
+      
+      Y lo mejor de todo: <strong>cada paso tiene su recompensa 🎁</strong><br><br>
+      
+      ¿Estás lista para empezar esta aventura conmigo? ❤️
+    </p>
+
+    <button onclick="empezar()">Comenzar 💘</button>
+  </div>
+
+  <script>
+    function empezar() {
+      Swal.fire({
+        title: "💖 Que empiece el juego 💖",
+        text: "Prepárate... esto recién comienza 😏",
+        icon: "success",
+        confirmButtonText: "Vamos"
+      }).then(() => {
+        window.location.href = "nivel1.html"; // 👉 tu primera pregunta
+      });
+    }
+  </script>
+
+</body>
+</html>

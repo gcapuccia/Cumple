@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Feliz Cumple ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Fuente linda -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <!-- SweetAlert2 -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+  <div class="container">
+    <h1>🎉 Feliz Cumple Amor 🎉</h1>
+    
+    <p>
+      Bienvenida a tu aventura 💖<br>
+      Para comenzar, una tarea facil:<br><br>
+      <strong>"hay un codigo oculto en la casa ..." 😏</strong>
+    </p>
+
+    <input type="number" id="codigo" maxlength="4" placeholder="----" inputmode="numeric">
+    <button onclick="validar()">Desbloquear</button>
+  </div>
+
+  <script>
+    function validar() {
+      const codigo = document.getElementById("codigo").value.trim();
+
+      const correcto = "3030"; // 👉 CAMBIAR POR TU CODIGO
+
+      // Validación: solo 4 números
+      if (!/^\d{4}$/.test(codigo)) {
+        Swal.fire({
+          title: "⚠️ Atención",
+          text: "Ingresá un código válido de 4 números",
+          icon: "warning",
+          confirmButtonText: "Ok"
+        });
+        return;
+      }
+
+      if (codigo === correcto) {
+        Swal.fire({
+          title: "🎉 Correcto 🎉",
+          text: "vas muy bien! 😍",
+          icon: "success",
+          confirmButtonText: "Continuar"
+        }).then(() => {
+          window.location.href = "nivel2.html"; // 👉 siguiente nivel
+        });
+
+      } else {
+        Swal.fire({
+          title: "❌ Código incorrecto",
+          text: "Ese no es el código... busca bien 😏",
+          icon: "error",
+          confirmButtonText: "Intentar otra vez"
+        });
+      }
+    }
+  </script>
+
+</body>
+</html>
